@@ -1,0 +1,1 @@
+The openF1 projects aims to make F1 analytics accessible to enthusiasts in real-time. 
